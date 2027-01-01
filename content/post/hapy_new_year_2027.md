@@ -5,7 +5,7 @@ categories:
   - "Miscellaneous"
 ---
 
-![avatar][https://images.unsplash.com/photo-1506744038136-46273834b3fb]
+![avatar](https://images.unsplash.com/photo-1506744038136-46273834b3fb)
 <!--more-->
 
 Welcome to 2027. Wishing you bright mornings, gentle peace, and good days ahead.
